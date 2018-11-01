@@ -24,6 +24,6 @@ Based on gorilla/mux router.
 ```go
     app.Router.Group("/api", func(r *framework.Router) {
         c := &controllers.UserController{}
-        r.Get("/rsers", c.Index)
+        r.Get("/users", c.Index)
     })
 ```
