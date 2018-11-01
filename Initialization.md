@@ -8,6 +8,6 @@ func main() {
 }
 ```
 
-# To Do
+### To Do
 
 * The server listener is only listening in localhost:8000. This should be configurable using the .env file
